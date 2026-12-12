@@ -1,0 +1,39 @@
+{
+  "pixar-features": {
+    "source": "Pixar Animation Studios · Feature Films",
+    "url": "https://www.pixar.com/feature-films/",
+    "scope": "All 15 Pixar feature films with listed release years from 2004 through 2018 inclusive. Years as displayed by Pixar. Rows are releases, not announced projects.",
+    "columns": {
+      "title": "TEXT",
+      "release_year": "INTEGER"
+    },
+    "checked": "2026-12-11",
+    "rows": 15
+  },
+  "oscars-original-score-1978": {
+    "source": "Academy of Motion Picture Arts and Sciences · 50th Academy Awards",
+    "url": "https://www.oscars.org/oscars/ceremonies/1978",
+    "scope": "All five Music (Original Score) nominees at the 1978 ceremony, which honored 1977 films. The winner is included among the nominees.",
+    "columns": {
+      "title": "TEXT",
+      "composer": "TEXT",
+      "ceremony_year": "INTEGER",
+      "won": "INTEGER"
+    },
+    "checked": "2026-12-11",
+    "rows": 5
+  },
+  "registry-2026": {
+    "source": "Library of Congress · 2026 National Film Registry announcement",
+    "url": "https://blogs.loc.gov/now-see-hear/2026/12/announcing-the-2026-national-film-registry/",
+    "scope": "All 25 entries in the December 9, 2026 selection announcement. For multi-year entries the two columns retain the reported range. Calendar-year differences do not measure elapsed time to the day.",
+    "columns": {
+      "title": "TEXT",
+      "release_start_year": "INTEGER",
+      "release_end_year": "INTEGER",
+      "selection_year": "INTEGER"
+    },
+    "checked": "2026-12-11",
+    "rows": 25
+  }
+}

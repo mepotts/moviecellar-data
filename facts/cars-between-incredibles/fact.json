@@ -1,0 +1,27 @@
+{
+  "dataset": "pixar-features",
+  "post": "Pixar released all three Cars movies between The Incredibles and Incredibles 2.",
+  "method": "Return the five named features ordered by release year. The three Cars releases must fall strictly between the two Incredibles releases.",
+  "expected": [
+    [
+      "The Incredibles",
+      2004
+    ],
+    [
+      "Cars",
+      2006
+    ],
+    [
+      "Cars 2",
+      2011
+    ],
+    [
+      "Cars 3",
+      2017
+    ],
+    [
+      "Incredibles 2",
+      2018
+    ]
+  ]
+}

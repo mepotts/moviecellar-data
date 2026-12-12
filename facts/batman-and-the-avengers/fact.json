@@ -1,0 +1,13 @@
+{
+  "dataset": "registry-2026",
+  "post": "Batman (1989) and The Avengers (2012) made the National Film Registry on the same day. Their releases were 23 years apart.",
+  "method": "Find the two selections in the same December 9 announcement. Subtract the earlier release year from the later one. Both entries list a single release year.",
+  "expected": [
+    [
+      "Batman",
+      "The Avengers",
+      2026,
+      23
+    ]
+  ]
+}

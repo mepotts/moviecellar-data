@@ -1,0 +1,17 @@
+{
+  "dataset": "oscars-original-score-1978",
+  "post": "John Williams lost the Original Score Oscar for Close Encounters of the Third Kind to John Williams for Star Wars.",
+  "method": "Find every composer with multiple nominations in this category at the same ceremony and show their results. A win is recorded as 1.",
+  "expected": [
+    [
+      "John Williams",
+      "Star Wars",
+      1
+    ],
+    [
+      "John Williams",
+      "Close Encounters of the Third Kind",
+      0
+    ]
+  ]
+}
