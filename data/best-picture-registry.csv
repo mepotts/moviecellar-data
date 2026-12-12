@@ -1,0 +1,99 @@
+ceremony,ceremony_year,film_year,title,registry_class
+1,1929,1927,Wings,1997
+2,1930,1928,The Broadway Melody,not selected
+3,1930,1929,All Quiet on the Western Front,1990
+4,1931,1930,Cimarron,not selected
+5,1932,1931,Grand Hotel,2007
+6,1934,1932,Cavalcade,not selected
+7,1935,1934,It Happened One Night,1993
+8,1936,1935,Mutiny on the Bounty,not selected
+9,1937,1936,The Great Ziegfeld,not selected
+10,1938,1937,The Life of Emile Zola,2000
+11,1939,1938,You Can't Take It with You,not selected
+12,1940,1939,Gone with the Wind,1989
+13,1941,1940,Rebecca,2018
+14,1942,1941,How Green Was My Valley,1990
+15,1943,1942,Mrs. Miniver,2009
+16,1944,1943,Casablanca,1989
+17,1945,1944,Going My Way,2004
+18,1946,1945,The Lost Weekend,2011
+19,1947,1946,The Best Years of Our Lives,1989
+20,1948,1947,Gentleman's Agreement,2017
+21,1949,1948,Hamlet,not selected
+22,1950,1949,All the King's Men,2001
+23,1951,1950,All about Eve,1990
+24,1952,1951,An American in Paris,1993
+25,1953,1952,The Greatest Show on Earth,not selected
+26,1954,1953,From Here to Eternity,2002
+27,1955,1954,On the Waterfront,1989
+28,1956,1955,Marty,1994
+29,1957,1956,Around the World in 80 Days,not selected
+30,1958,1957,The Bridge on the River Kwai,1997
+31,1959,1958,Gigi,1991
+32,1960,1959,Ben-Hur,2004
+33,1961,1960,The Apartment,1994
+34,1962,1961,West Side Story,1997
+35,1963,1962,Lawrence of Arabia,1991
+36,1964,1963,Tom Jones,not selected
+37,1965,1964,My Fair Lady,2018
+38,1966,1965,The Sound of Music,2001
+39,1967,1966,A Man for All Seasons,not selected
+40,1968,1967,In the Heat of the Night,2002
+41,1969,1968,Oliver!,not selected
+42,1970,1969,Midnight Cowboy,1994
+43,1971,1970,Patton,2003
+44,1972,1971,The French Connection,2005
+45,1973,1972,The Godfather,1990
+46,1974,1973,The Sting,2005
+47,1975,1974,The Godfather Part II,1993
+48,1976,1975,One Flew over the Cuckoo's Nest,1993
+49,1977,1976,Rocky,2006
+50,1978,1977,Annie Hall,1992
+51,1979,1978,The Deer Hunter,1996
+52,1980,1979,Kramer vs. Kramer,not selected
+53,1981,1980,Ordinary People,not selected
+54,1982,1981,Chariots of Fire,not selected
+55,1983,1982,Gandhi,not selected
+56,1984,1983,Terms of Endearment,not selected
+57,1985,1984,Amadeus,2019
+58,1986,1985,Out of Africa,not selected
+59,1987,1986,Platoon,2019
+60,1988,1987,The Last Emperor,not selected
+61,1989,1988,Rain Man,2026
+62,1990,1989,Driving Miss Daisy,not selected
+63,1991,1990,Dances With Wolves,2007
+64,1992,1991,The Silence of the Lambs,2011
+65,1993,1992,Unforgiven,2004
+66,1994,1993,Schindler's List,2004
+67,1995,1994,Forrest Gump,2011
+68,1996,1995,Braveheart,not selected
+69,1997,1996,The English Patient,not selected
+70,1998,1997,Titanic,2017
+71,1999,1998,Shakespeare in Love,not selected
+72,2000,1999,American Beauty,not selected
+73,2001,2000,Gladiator,not selected
+74,2002,2001,A Beautiful Mind,not selected
+75,2003,2002,Chicago,not selected
+76,2004,2003,The Lord of the Rings: The Return of the King,not selected
+77,2005,2004,Million Dollar Baby,not selected
+78,2006,2005,Crash,not selected
+79,2007,2006,The Departed,not selected
+80,2008,2007,No Country for Old Men,2024
+81,2009,2008,Slumdog Millionaire,not selected
+82,2010,2009,The Hurt Locker,2020
+83,2011,2010,The King's Speech,not selected
+84,2012,2011,The Artist,not selected
+85,2013,2012,Argo,not selected
+86,2014,2013,12 Years a Slave,2023
+87,2015,2014,Birdman or (The Unexpected Virtue of Ignorance),not selected
+88,2016,2015,Spotlight,not selected
+89,2017,2016,Moonlight,not selected
+90,2018,2017,The Shape of Water,not yet eligible
+91,2019,2018,Green Book,not yet eligible
+92,2020,2019,Parasite,not yet eligible
+93,2021,2020,Nomadland,not yet eligible
+94,2022,2021,CODA,not yet eligible
+95,2023,2022,Everything Everywhere All at Once,not yet eligible
+96,2024,2023,Oppenheimer,not yet eligible
+97,2025,2024,Anora,not yet eligible
+98,2026,2025,One Battle after Another,not yet eligible

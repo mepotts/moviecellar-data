@@ -1,24 +1,15 @@
-# Ten Best Picture winners in a row, Midnight Cowboy through The Deer Hunter, are in the National Film Registry, and the next one, Kramer vs. Kramer, isn't.
+# The longest streak of Best Picture winners in the National Film Registry is ten straight, from Midnight Cowboy to The Deer Hunter.
 
-| ceremony_year | title | release_year | registry_class |
-| --- | --- | --- | --- |
-| 1969 | Oliver! | 1968 | not selected |
-| 1970 | Midnight Cowboy | 1969 | 1994 |
-| 1971 | Patton | 1970 | 2003 |
-| 1972 | The French Connection | 1971 | 2005 |
-| 1973 | The Godfather | 1972 | 1990 |
-| 1974 | The Sting | 1973 | 2005 |
-| 1975 | The Godfather Part II | 1974 | 1993 |
-| 1976 | One Flew Over the Cuckoo's Nest | 1975 | 1993 |
-| 1977 | Rocky | 1976 | 2006 |
-| 1978 | Annie Hall | 1977 | 1992 |
-| 1979 | The Deer Hunter | 1978 | 1996 |
-| 1980 | Kramer vs. Kramer | 1979 | not selected |
+| winners_in_a_row | first_winner | first_film_year | last_winner | last_film_year | next_winner | next_winner_status |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10 | Midnight Cowboy | 1969 | The Deer Hunter | 1978 | Kramer vs. Kramer | not selected |
+| 9 | Gone with the Wind | 1939 | Gentleman's Agreement | 1947 | Hamlet | not selected |
+| 6 | The Bridge on the River Kwai | 1957 | Lawrence of Arabia | 1962 | Tom Jones | not selected |
 
-List the Best Picture winners from the 1969 through 1980 ceremonies in order, with the year each film joined the National Film Registry. The ten winners from the 1970 through 1979 ceremonies are all in the Registry. The winners on either side are not.
+Number the winners by ceremony, keep the ones in the Registry and group consecutive ceremonies into streaks. The three longest streaks are shown with the winner that came next.
 
-**Coverage.** Best Picture winners at the 41st through 52nd Academy Awards, held 1969 through 1980, checked against the Library of Congress listing of all 950 Registry entries through the 2026 class. "not selected" means the title is absent from that listing. Winners are from the Academy's ceremony pages, https://www.oscars.org/oscars/ceremonies/ followed by the ceremony year. Release years for the ten Registry films are as the Registry lists them; the other two are the Academy's film years.
+**Coverage.** All 98 Best Picture winners, from the 1st Academy Awards (1929) through the 98th (2026), checked against the Library of Congress listing of all 950 Registry entries through the 2026 class. registry_class is the year a film was selected. "not selected" means the film is absent from the listing. "not yet eligible" marks films from 2017 on, because the Registry only takes films at least 10 years old. Film years are the Academy's. Cavalcade won for the 1932–33 season, so no winner is dated 1933. Titles are styled as in the Academy's awards records. Each ceremony's winners are at https://www.oscars.org/oscars/ceremonies/ followed by the ceremony year.
 
-[Source](https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/) · [Source rows](../../data/best-picture-registry-run.csv) · [SQL](query.sql)
+[Source](https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/) · [Source rows](../../data/best-picture-registry.csv) · [SQL](query.sql)
 
-Library of Congress · Complete National Film Registry listing, with the Academy Awards ceremony pages. Checked 2026-12-11.
+Academy of Motion Picture Arts and Sciences · Best Picture winners, with the Library of Congress National Film Registry listing. Checked 2026-12-11.
