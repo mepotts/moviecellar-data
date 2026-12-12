@@ -1,4 +1,4 @@
-# Batman (1989) and The Avengers (2012) made the National Film Registry on the same day. Their releases were 23 years apart.
+# Batman came out in 1989. The Avengers came out in 2012. The National Film Registry announced them together in its 2026 class.
 
 | earlier | later | selection_year | years_apart |
 | --- | --- | --- | --- |

@@ -9,7 +9,9 @@ import subprocess
 import sys
 from contextlib import closing
 from pathlib import Path
+from urllib.error import URLError
 from urllib.parse import urlparse
+from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parent
 
@@ -79,21 +81,29 @@ def git(*args):
 
 
 def draft(folder, post, public_link):
-    print(post)
     if not public_link:
-        print(f"\nEvidence: {folder / 'README.md'}")
+        print(f"{post}\n\nEvidence: {folder / 'README.md'}")
         return
     if git("status", "--porcelain"):
         raise ValueError("Commit changes before generating a GitHub permalink")
+    if "origin" not in git("remote").splitlines():
+        raise ValueError("No GitHub origin yet. Omit --github for a local preview.")
     remote = git("remote", "get-url", "origin")
     match = re.fullmatch(r"(?:https://github\.com/|git@github\.com:)([\w.-]+/[\w.-]+)", remote)
     if not match:
         raise ValueError("Set origin to the published GitHub repository")
     head = git("rev-parse", "HEAD")
-    if not git("branch", "--remotes", "--contains", head, "--list", "origin/*"):
-        raise ValueError("The checked-out revision has no matching origin tracking branch")
     repo = match.group(1).removesuffix(".git")
-    print(f"\nSource reply: https://github.com/{repo}/blob/{head}/facts/{folder.name}/README.md")
+    path = f"facts/{folder.name}/README.md"
+    try:
+        with urlopen(f"https://raw.githubusercontent.com/{repo}/{head}/{path}", timeout=10) as response:
+            published = response.read().decode("utf-8")
+    except URLError as err:
+        raise ValueError(f"Cannot verify the public evidence for this commit ({err.reason}). "
+                         "Omit --github for a local preview.") from err
+    if published.splitlines() != (folder / "README.md").read_text(encoding="utf-8").splitlines():
+        raise ValueError("Published evidence does not match the local copy")
+    print(f"{post}\n\nSource reply: https://github.com/{repo}/blob/{head}/{path}")
 
 
 def main():
