@@ -39,12 +39,12 @@
   "best-picture-registry": {
     "source": "Academy of Motion Picture Arts and Sciences · Best Picture winners, with the Library of Congress National Film Registry listing",
     "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/",
-    "scope": "All 98 Best Picture winners, from the 1st Academy Awards (1929) through the 98th (2026), checked against the Library of Congress listing of all 950 Registry entries through the 2026 class. registry_class is the year a film was selected. \"not selected\" means the film is absent from the listing. \"not yet eligible\" marks films from 2017 on, because the Registry only takes films at least 10 years old. Film years are the Academy's. Cavalcade won for the 1932–33 season, so no winner is dated 1933. Titles are styled as in the Academy's awards records. Each ceremony's winners are at https://www.oscars.org/oscars/ceremonies/ followed by the ceremony year.",
+    "scope": "All 98 Best Picture winners, from the 1st Academy Awards (1929) through the 98th (2026), checked against the Library of Congress listing of all 950 Registry entries through the 2026 class. registry_class is the year a film was selected. \"not selected\" means the film is absent from the listing. \"not yet eligible\" marks films from 2017 on, because the Registry only takes films at least 10 years old. film_year follows the Academy's labels. The first six awards covered August-to-July seasons, labeled 1927/28 through 1932/33; the sixth ran from August 1932 through December 1933, which is why no ceremony was held in 1933. From 1934 the awards follow the calendar year. Titles are styled as in the Academy's awards records. Each ceremony's winners are at https://www.oscars.org/oscars/ceremonies/ followed by the ceremony year.",
     "reuse": "Titles, years and Registry classes are facts transcribed from the Academy's awards records and the Library of Congress listing, which is U.S. government metadata.",
     "columns": {
       "ceremony": "INTEGER",
       "ceremony_year": "INTEGER",
-      "film_year": "INTEGER",
+      "film_year": "TEXT",
       "title": "TEXT",
       "registry_class": "TEXT"
     },
