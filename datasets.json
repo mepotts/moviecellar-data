@@ -35,5 +35,19 @@
     },
     "checked": "2026-12-11",
     "rows": 25
+  },
+  "best-picture-registry-run": {
+    "source": "Library of Congress · Complete National Film Registry listing, with the Academy Awards ceremony pages",
+    "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/",
+    "scope": "Best Picture winners at the 41st through 52nd Academy Awards, held 1969 through 1980, checked against the Library of Congress listing of all 950 Registry entries through the 2026 class. \"not selected\" means the title is absent from that listing. Winners are from the Academy's ceremony pages, https://www.oscars.org/oscars/ceremonies/ followed by the ceremony year. Release years for the ten Registry films are as the Registry lists them; the other two are the Academy's film years.",
+    "reuse": "Titles, years and Registry classes are facts transcribed from the linked listings. The Registry listing is U.S. government metadata.",
+    "columns": {
+      "ceremony_year": "INTEGER",
+      "title": "TEXT",
+      "release_year": "INTEGER",
+      "registry_class": "TEXT"
+    },
+    "checked": "2026-12-11",
+    "rows": 12
   }
 }

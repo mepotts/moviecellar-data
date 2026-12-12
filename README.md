@@ -7,6 +7,7 @@ Quick movie facts for Bluesky. Open a fact to see its source, the exact rows beh
 | [Pixar released three Cars movies between the two Incredibles films.](facts/cars-between-incredibles/README.md) | Pixar feature film catalog |
 | [John Williams lost the Original Score Oscar to himself.](facts/williams-against-williams/README.md) | Academy Awards, 1978 ceremony |
 | [Batman and The Avengers entered the National Film Registry together.](facts/batman-and-the-avengers/README.md) | Library of Congress, 2026 class |
+| [Ten straight Best Picture winners made the National Film Registry. Kramer vs. Kramer didn’t.](facts/best-picture-registry-run/README.md) | Library of Congress and Academy Awards |
 
 ## Reproduce the facts
 
